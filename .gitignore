@@ -1,0 +1,119 @@
+# ============================================================
+# Secrets & local configuration
+# ============================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+.claude/settings.local.json
+
+# ============================================================
+# RFQ data: customer packages must never be committed
+# (synthetic test packages belong in tests/fixtures/)
+# ============================================================
+data/
+uploads/
+storage/
+exports/
+reports/output/
+
+
+# Local vector stores / model caches (Milestone 7+)
+chroma/
+.chroma/
+qdrant_storage/
+lancedb/
+faiss_index/
+*.faiss
+.cache/huggingface/
+models/
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# Virtual environments (uv.lock IS committed)
+.venv/
+venv/
+env/
+ENV/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.dmypy.json
+.hypothesis/
+.tox/
+.nox/
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ============================================================
+# Logs, temp, databases
+# ============================================================
+logs/
+*.log
+tmp/
+temp/
+*.tmp
+*.sqlite3
+*.db
+
+# ============================================================
+# Docker
+# ============================================================
+docker-compose.override.yml
+.docker-data/
+
+# ============================================================
+# Editors & OS
+# ============================================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Claude Code / AI assistant files (local only)
+# ============================================================
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+.mcp.json
+.claudeignore
+
+# ============================================================
+# Tests (kept local only)
+# ============================================================
+tests/
